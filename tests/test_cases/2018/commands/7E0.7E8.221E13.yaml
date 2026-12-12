@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221E13
+test_cases:
+- expected_values:
+    TAURUS_ACT_TURBINE_SHFT_SPD: 2001
+  response: 7E805621E131F44
+- expected_values:
+    TAURUS_ACT_TURBINE_SHFT_SPD: 2003.75
+  response: 7E805621E131F4F
+- expected_values:
+    TAURUS_ACT_TURBINE_SHFT_SPD: 2009
+  response: 7E805621E131F64
+- expected_values:
+    TAURUS_ACT_TURBINE_SHFT_SPD: 2009.25
+  response: 7E805621E131F65
+- expected_values:
+    TAURUS_ACT_TURBINE_SHFT_SPD: 2011
+  response: 7E805621E131F6C

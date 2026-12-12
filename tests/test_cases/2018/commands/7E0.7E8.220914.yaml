@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    TAURUS_APP1_V: 0.7666
+  response: '7E8056209140311'
+- expected_values:
+    TAURUS_APP1_V: 0.77051
+  response: '7E8056209140315'
