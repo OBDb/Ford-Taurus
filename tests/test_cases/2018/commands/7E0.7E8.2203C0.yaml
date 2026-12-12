@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2203C0
+test_cases:
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C09A
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0A0
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0A7
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0A8
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0AF
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0B2
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0B5
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0C1
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0C4
+- expected_values:
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0CD

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.34
+  response: 7E80562F4423034
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.391
+  response: 7E80562F4423067
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.417
+  response: 7E80562F4423081
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.443
+  response: 7E80562F442309B
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.468
+  response: 7E80562F44230B4
+- expected_values:
+    TAURUS_BAT_V_7E0: 12.52
+  response: 7E80562F44230E8
