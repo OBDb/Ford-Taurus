@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22033D
+test_cases:
+- expected_values:
+    TAURUS_MASS_AIRFLOW_SENS: 1733
+  response: 7E80562033D1B14
+- expected_values:
+    TAURUS_MASS_AIRFLOW_SENS: 3649.5
+  response: 7E80562033D3906
+- expected_values:
+    TAURUS_MASS_AIRFLOW_SENS: 6329
+  response: 7E80562033D62E4
