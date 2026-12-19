@@ -1,0 +1,7 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B368C3C
+    72E216202800046E900
