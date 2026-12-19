@@ -4,5 +4,5 @@ test_cases:
     TAURUS_CYL_HEAD_T_7E0_2: 87
   response: 7E80462F4057F
 - expected_values:
-    TAURUS_CYL_HEAD_T_7E0_2: 98
-  response: 7E80462F4058A
+    TAURUS_CYL_HEAD_T_7E0_2: 101
+  response: 7E80462F4058D
