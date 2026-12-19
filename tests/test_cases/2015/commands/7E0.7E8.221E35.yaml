@@ -7,5 +7,11 @@ test_cases:
     TAURUS_DES_TQ_CONV_SLIP: 20
   response: 7E805621E350050
 - expected_values:
+    TAURUS_DES_TQ_CONV_SLIP: 30
+  response: 7E805621E350078
+- expected_values:
+    TAURUS_DES_TQ_CONV_SLIP: 40
+  response: 7E805621E3500A0
+- expected_values:
     TAURUS_DES_TQ_CONV_SLIP: 1020
   response: 7E805621E350FF0

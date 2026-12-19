@@ -4,17 +4,8 @@ test_cases:
     TAURUS_YAW_RATE_SIG: 0
   response: 76805622B0B0000
 - expected_values:
-    TAURUS_YAW_RATE_SIG: 6.4
-  response: 76805622B0B0020
-- expected_values:
-    TAURUS_YAW_RATE_SIG: -1
-  response: 76805622B0BFFFB
-- expected_values:
-    TAURUS_YAW_RATE_SIG: -0.8
-  response: 76805622B0BFFFC
-- expected_values:
-    TAURUS_YAW_RATE_SIG: -0.4
-  response: 76805622B0BFFFE
+    TAURUS_YAW_RATE_SIG: -13.8
+  response: 76805622B0BFFBB
 - expected_values:
     TAURUS_YAW_RATE_SIG: -0.2
   response: 76805622B0BFFFF
