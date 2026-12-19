@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    TAURUS_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    TAURUS_ACT_OUTPUT_SHFT_SPD: 4029.75
+  response: 7E805621E1B3EF7

@@ -1,5 +1,8 @@
 command_id: 730.738.22330C
 test_cases:
 - expected_values:
-    TAURUS_STEER_SHFT_TQ: -0.2
-  response: 7380462330C7D
+    TAURUS_STEER_SHFT_TQ: -2.2
+  response: 7380462330C69
+- expected_values:
+    TAURUS_STEER_SHFT_TQ: 2.3
+  response: 7380462330C96

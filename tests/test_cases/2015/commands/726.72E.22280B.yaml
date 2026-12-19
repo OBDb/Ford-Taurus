@@ -3,5 +3,30 @@ test_cases:
 - expected_values:
     TAURUS_TYRE_T: -40
   response: |-
+    72E100C62280B368C38
+    72E2174028A0046F600
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
     72E100C62280B368C3C
     72E216202800046E900
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B368C3C
+    72E2162028F0046F100
+- expected_values:
+    TAURUS_TYRE_T: 32
+  response: |-
+    72E100C62280B368C3F
+    72E21A0027648067D00
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B368C3F
+    72E21A0028000463500
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B368C4B
+    72E213B02C60046E400
