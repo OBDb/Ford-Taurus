@@ -4,5 +4,8 @@ test_cases:
     TAURUS_ACT_OUTPUT_SHFT_SPD: 0
   response: 7E805621E1B0000
 - expected_values:
+    TAURUS_ACT_OUTPUT_SHFT_SPD: 3453.75
+  response: 7E805621E1B35F7
+- expected_values:
     TAURUS_ACT_OUTPUT_SHFT_SPD: 4029.75
   response: 7E805621E1B3EF7

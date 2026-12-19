@@ -4,5 +4,5 @@ test_cases:
     TAURUS_MIS_MON_STAT: 0
   response: 7E8046203C000
 - expected_values:
-    TAURUS_MIS_MON_STAT: 0
-  response: 7E8046203C073
+    TAURUS_MIS_MON_STAT: 1
+  response: 7E8046203C0FE
