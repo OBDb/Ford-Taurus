@@ -4,8 +4,8 @@ test_cases:
     TAURUS_APP1_V: 0.75
   response: '7E8056209140300'
 - expected_values:
-    TAURUS_APP1_V: 1.47363
-  response: 7E80562091405E5
+    TAURUS_APP1_V: 1.22461
+  response: 7E80562091404E6
 - expected_values:
     TAURUS_APP1_V: 2.31836
   response: '7E8056209140946'
