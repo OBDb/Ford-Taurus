@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220370
+test_cases:
+- expected_values:
+    TAURUS_MAP_HIRES: 37.75
+  response: '7E8056203700097'
+- expected_values:
+    TAURUS_MAP_HIRES: 38.25
+  response: '7E8056203700099'
+- expected_values:
+    TAURUS_MAP_HIRES: 39.25
+  response: 7E805620370009D

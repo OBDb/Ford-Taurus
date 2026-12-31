@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    TAURUS_PF_DIFF_P_FEEDBACK_V: 1.48504
+  response: 7E8056203E305F0
+- expected_values:
+    TAURUS_PF_DIFF_P_FEEDBACK_V: 1.48992
+  response: 7E8056203E305F5
