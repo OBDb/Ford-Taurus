@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F406|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_STFT: -11.71875
+  response: 7E80462F40671
+- expected_values:
+    TAURUS_STFT: -7.03125
+  response: 7E80462F40677
+- expected_values:
+    TAURUS_STFT: -3.90625
+  response: 7E80462F4067B
+- expected_values:
+    TAURUS_STFT: -1.5625
+  response: 7E80462F4067E
+- expected_values:
+    TAURUS_STFT: 3.125
+  response: 7E80462F40684
+- expected_values:
+    TAURUS_STFT: 4.6875
+  response: 7E80462F40686
+- expected_values:
+    TAURUS_STFT: 7.8125
+  response: 7E80462F4068A
+- expected_values:
+    TAURUS_STFT: 8.59375
+  response: 7E80462F4068B

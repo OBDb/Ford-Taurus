@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22DD01|fc=1,f=2013-
+test_cases:
+- expected_values:
+    TAURUS_ODO_7E0: 156525
+  response: 7E80662DD0102636D
+- expected_values:
+    TAURUS_ODO_7E0: 156526
+  response: 7E80662DD0102636E

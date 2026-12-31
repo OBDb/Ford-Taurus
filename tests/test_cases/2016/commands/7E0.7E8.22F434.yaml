@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.4138
+  response: 7E80762F4347E057FD6
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.54873
+  response: 7E80762F4347F337FE4
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.60323
+  response: 7E80762F4347FAD7FEA
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.6287
+  response: 7E80762F4347FE67FEA
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.63764
+  response: 7E80762F4347FFA7FE6
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.67919
+  response: 7E80762F43480577FEA
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.6841
+  response: 7E80762F43480627FEC
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.89901
+  response: 7E80762F43482437FFC
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.9209
+  response: 7E80762F43482747FFF
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.92626
+  response: 7E80762F43482808004

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220316|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_VCT_INT_DUTY: 0
+  response: '7E8056203160000'
+- expected_values:
+    TAURUS_VCT_INT_DUTY: 34.95789
+  response: 7E8056203162CBF
+- expected_values:
+    TAURUS_VCT_INT_DUTY: 35.17151
+  response: 7E8056203162D05
+- expected_values:
+    TAURUS_VCT_INT_DUTY: 35.62927
+  response: 7E8056203162D9B
+- expected_values:
+    TAURUS_VCT_INT_DUTY: 36.93848
+  response: 7E8056203162F48

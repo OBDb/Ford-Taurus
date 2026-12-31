@@ -1,0 +1,20 @@
+command_id: 760.768.222B11|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_LAT_G: 0
+  response: 76805622B110000
+- expected_values:
+    TAURUS_LAT_G: 0.04
+  response: 76805622B110002
+- expected_values:
+    TAURUS_LAT_G: 0.22
+  response: 76805622B11000B
+- expected_values:
+    TAURUS_LAT_G: 1
+  response: 76805622B110045
+- expected_values:
+    TAURUS_LAT_G: -1
+  response: 76805622B11FFC9
+- expected_values:
+    TAURUS_LAT_G: -0.44
+  response: 76805622B11FFEA

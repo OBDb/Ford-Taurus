@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 44
+  response: 7E80462F40554
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 46
+  response: 7E80462F40556
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 50
+  response: 7E80462F4055A
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 53
+  response: 7E80462F4055D
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 56
+  response: 7E80462F40560
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 59
+  response: 7E80462F40563
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 62
+  response: 7E80462F40566
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 66
+  response: 7E80462F4056A
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 68
+  response: 7E80462F4056C
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 72
+  response: 7E80462F40570

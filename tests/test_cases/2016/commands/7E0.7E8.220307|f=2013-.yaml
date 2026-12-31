@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220307|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.70251
+  response: 7E8056203072DB3
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.72388
+  response: 7E8056203072DBA
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.72998
+  response: 7E8056203072DBC
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.7605
+  response: 7E8056203072DC6
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.80627
+  response: 7E8056203072DD5
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.81848
+  response: 7E8056203072DD9
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.82764
+  response: 7E8056203072DDC
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.83984
+  response: 7E8056203072DE0
+- expected_values:
+    TAURUS_LPFP_DUTY: 35.8551
+  response: 7E8056203072DE5

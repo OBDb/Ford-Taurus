@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221E16|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 0.99951
+  response: 7E805621E160FFE
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 1.84277
+  response: 7E805621E161D7C
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 1.84912
+  response: 7E805621E161D96
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 2.93311
+  response: 7E805621E162EEE
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 4.43652
+  response: 7E805621E1646FC
+- expected_values:
+    TAURUS_AXLE_GEAR_RATIO_MEAS: 5
+  response: 7E805621E165000

@@ -1,0 +1,37 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    TAURUS_TYRE_T: 31
+  response: |-
+    72E100C62280B3766C2
+    72E212001A947063100
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B3766C2
+    72E218C027600467000
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B3766F0
+    72E218902850046A100
+- expected_values:
+    TAURUS_TYRE_T: -40
+  response: |-
+    72E100C62280B3766F0
+    72E2189028A0046A100
+- expected_values:
+    TAURUS_TYRE_T: 26
+  response: |-
+    72E100C62280B670F71
+    72E21610280424B6500
+- expected_values:
+    TAURUS_TYRE_T: -5
+  response: |-
+    72E100C62280B67F00F
+    72E219C07F823E8CF00
+- expected_values:
+    TAURUS_TYRE_T: 4
+  response: |-
+    72E100C62280BE62058
+    72E21DF096A2C7CF100

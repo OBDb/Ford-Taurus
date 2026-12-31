@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220304
+test_cases:
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.33305
+  response: 7E80562030472BB
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.33549
+  response: 7E80562030472C0
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.33793
+  response: 7E80562030472C5
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.34037
+  response: 7E80562030472CA
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.34281
+  response: 7E80562030472CF
+- expected_values:
+    TAURUS_CMD_GEN_V: 14.34525
+  response: 7E80562030472D4
