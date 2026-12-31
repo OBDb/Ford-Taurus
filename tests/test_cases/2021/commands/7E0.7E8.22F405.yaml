@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     TAURUS_CYL_HEAD_T_7E0_2: 81
   response: 7E80462F40579
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 90
+  response: 7E80462F40582
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 91
+  response: 7E80462F40583
+- expected_values:
+    TAURUS_CYL_HEAD_T_7E0_2: 93
+  response: 7E80462F40585

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TAURUS_TOT: 67.9375
   response: 7E805621E1C043F
+- expected_values:
+    TAURUS_TOT: 81
+  response: 7E805621E1C0510

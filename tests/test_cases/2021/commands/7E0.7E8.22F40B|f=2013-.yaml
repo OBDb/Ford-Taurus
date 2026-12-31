@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TAURUS_MAP: 5.65652
   response: 7E80462F40B27
+- expected_values:
+    TAURUS_MAP: 12.03823
+  response: 7E80462F40B53

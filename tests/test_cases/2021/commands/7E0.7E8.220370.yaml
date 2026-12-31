@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     TAURUS_MAP_HIRES: 75.5
   response: 7E805620370012E
+- expected_values:
+    TAURUS_MAP_HIRES: 84.75
+  response: '7E8056203700153'
+- expected_values:
+    TAURUS_MAP_HIRES: 108.75
+  response: 7E80562037001B3

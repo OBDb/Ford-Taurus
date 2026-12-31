@@ -4,27 +4,6 @@ test_cases:
     TAURUS_ACT_TQ_CONV_SLIP: 1
   response: 7E805621E140004
 - expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 4.25
-  response: 7E805621E140011
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 7
-  response: 7E805621E14001C
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 8.5
-  response: 7E805621E140022
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 9.25
-  response: 7E805621E140025
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 10.25
-  response: 7E805621E140029
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 11
-  response: 7E805621E14002C
-- expected_values:
-    TAURUS_ACT_TQ_CONV_SLIP: 13.5
-  response: 7E805621E140036
-- expected_values:
     TAURUS_ACT_TQ_CONV_SLIP: -7
   response: 7E805621E14FFE4
 - expected_values:

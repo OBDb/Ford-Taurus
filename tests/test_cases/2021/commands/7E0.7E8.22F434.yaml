@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.22F434
 test_cases:
 - expected_values:
-    TAURUS_AIR_FUEL_RAT: 13.79366
-  response: 7E80762F43478997FD5
+    TAURUS_AIR_FUEL_RAT: 12.64899
+  response: 7E80762F4346E977F99
 - expected_values:
     TAURUS_AIR_FUEL_RAT: 14.76899
   response: 7E80762F43481207FFC
+- expected_values:
+    TAURUS_AIR_FUEL_RAT: 14.87622
+  response: 7E80762F43482107FFC
 - expected_values:
     TAURUS_AIR_FUEL_RAT: 29.2801
   response: 7E80762F434FFFF813C
