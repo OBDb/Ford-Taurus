@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.221E35
 test_cases:
 - expected_values:
+    TAURUS_DES_TQ_CONV_SLIP: 5
+  response: 7E805621E350014
+- expected_values:
+    TAURUS_DES_TQ_CONV_SLIP: 110.5
+  response: 7E805621E3501BA
+- expected_values:
     TAURUS_DES_TQ_CONV_SLIP: 1023
   response: 7E805621E350FFC

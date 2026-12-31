@@ -1,5 +1,8 @@
 command_id: 7DF.221E1C|f=2013-
 test_cases:
 - expected_values:
+    TAURUS_TOT: 41.5625
+  response: 7E805621E1C0299
+- expected_values:
     TAURUS_TOT: 67.9375
   response: 7E805621E1C043F

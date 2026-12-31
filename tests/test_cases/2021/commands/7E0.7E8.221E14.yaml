@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221E14
 test_cases:
 - expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 1
+  response: 7E805621E140004
+- expected_values:
     TAURUS_ACT_TQ_CONV_SLIP: 4.25
   response: 7E805621E140011
 - expected_values:
@@ -21,3 +24,9 @@ test_cases:
 - expected_values:
     TAURUS_ACT_TQ_CONV_SLIP: 13.5
   response: 7E805621E140036
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: -7
+  response: 7E805621E14FFE4
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: -3
+  response: 7E805621E14FFF4
