@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     TAURUS_APP1_V: 0.81543
   response: '7E8056209140343'
+- expected_values:
+    TAURUS_APP1_V: 1.06445
+  response: '7E8056209140442'
+- expected_values:
+    TAURUS_APP1_V: 1.31348
+  response: '7E8056209140541'
