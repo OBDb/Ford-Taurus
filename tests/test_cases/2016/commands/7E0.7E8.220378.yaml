@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220378
+test_cases:
+- expected_values:
+    TAURUS_GEN_CTRL: 27.12618
+  response: 7E80562037822B8
+- expected_values:
+    TAURUS_GEN_CTRL: 27.88307
+  response: 7E80562037823B0
+- expected_values:
+    TAURUS_GEN_CTRL: 29.46401
+  response: 7E80562037825B6
+- expected_values:
+    TAURUS_GEN_CTRL: 30.24227
+  response: 7E80562037826B5
+- expected_values:
+    TAURUS_GEN_CTRL: 32.18334
+  response: '7E8056203782931'
+- expected_values:
+    TAURUS_GEN_CTRL: 32.5801
+  response: 7E80562037829B3
+- expected_values:
+    TAURUS_GEN_CTRL: 33.37057
+  response: 7E8056203782AB6
+- expected_values:
+    TAURUS_GEN_CTRL: 34.15188
+  response: 7E8056203782BB6
+- expected_values:
+    TAURUS_GEN_CTRL: 39.21515
+  response: '7E8056203783231'

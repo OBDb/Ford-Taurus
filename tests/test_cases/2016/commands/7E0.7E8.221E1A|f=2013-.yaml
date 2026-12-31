@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221E1A|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 392
+  response: 7E805621E1A00C4
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 620
+  response: 7E805621E1A0136
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 694
+  response: 7E805621E1A015B
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 722
+  response: 7E805621E1A0169
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 724
+  response: 7E805621E1A016A
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 728
+  response: 7E805621E1A016C
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 968
+  response: 7E805621E1A01E4
+- expected_values:
+    TAURUS_PCM_CMD_TRANS_MAIN_LINE_P: 1160
+  response: 7E805621E1A0244

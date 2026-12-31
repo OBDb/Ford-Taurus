@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F42F|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_FLI: 0
+  response: 7E80462F42F00
+- expected_values:
+    TAURUS_FLI: 6.66667
+  response: 7E80462F42F11
+- expected_values:
+    TAURUS_FLI: 29.01961
+  response: 7E80462F42F4A
+- expected_values:
+    TAURUS_FLI: 32.54902
+  response: 7E80462F42F53
+- expected_values:
+    TAURUS_FLI: 40.39216
+  response: 7E80462F42F67

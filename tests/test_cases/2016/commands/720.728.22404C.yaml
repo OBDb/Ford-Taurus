@@ -1,0 +1,17 @@
+command_id: 720.728.22404C
+test_cases:
+- expected_values:
+    TAURUS_ODO: 156525.8
+  response: 7280662404C17E24A
+- expected_values:
+    TAURUS_ODO: 156525.9
+  response: 7280662404C17E24B
+- expected_values:
+    TAURUS_ODO: 156526
+  response: 7280662404C17E24C
+- expected_values:
+    TAURUS_ODO: 156526.4
+  response: 7280662404C17E250
+- expected_values:
+    TAURUS_ODO: 156526.5
+  response: 7280662404C17E251

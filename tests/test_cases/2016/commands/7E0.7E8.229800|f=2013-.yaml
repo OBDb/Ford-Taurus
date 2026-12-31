@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.229800|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.20703
+  response: 7E80562980004D4
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.2168
+  response: 7E80562980004DE
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.25098
+  response: '7E8056298000501'
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.29004
+  response: '7E8056298000529'
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.33887
+  response: 7E805629800055B
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.38281
+  response: '7E8056298000588'
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.3877
+  response: 7E805629800058D
+- expected_values:
+    TAURUS_AC_P_SENS_V: 1.42188
+  response: 7E80562980005B0

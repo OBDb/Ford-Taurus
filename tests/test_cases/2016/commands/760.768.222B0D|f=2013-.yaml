@@ -1,0 +1,17 @@
+command_id: 760.768.222B0D|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_BRK_FL_P: 0
+  response: 76805622B0D0000
+- expected_values:
+    TAURUS_BRK_FL_P: 38
+  response: 76805622B0D0026
+- expected_values:
+    TAURUS_BRK_FL_P: 39
+  response: 76805622B0D0027
+- expected_values:
+    TAURUS_BRK_FL_P: 40
+  response: 76805622B0D0028
+- expected_values:
+    TAURUS_BRK_FL_P: 41
+  response: 76805622B0D0029

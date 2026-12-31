@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22031B|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 0
+  response: 7E80562031B0000
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 0.0625
+  response: 7E80562031B0001
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 1.375
+  response: 7E80562031B0016
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 6.25
+  response: 7E80562031B0064
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 50
+  response: 7E80562031BFFFD
+- expected_values:
+    TAURUS_VCT_EXH_ERR: 50
+  response: 7E80562031BFFFE

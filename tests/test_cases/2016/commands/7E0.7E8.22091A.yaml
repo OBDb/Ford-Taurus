@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22091A
+test_cases:
+- expected_values:
+    TAURUS_ETC_ANG_DES: 3.68359
+  response: 7E80562091A075E
+- expected_values:
+    TAURUS_ETC_ANG_DES: 4.04883
+  response: 7E80562091A0819
+- expected_values:
+    TAURUS_ETC_ANG_DES: 4.51172
+  response: 7E80562091A0906
+- expected_values:
+    TAURUS_ETC_ANG_DES: 4.56836
+  response: 7E80562091A0923
+- expected_values:
+    TAURUS_ETC_ANG_DES: 4.89258
+  response: 7E80562091A09C9
+- expected_values:
+    TAURUS_ETC_ANG_DES: 5.05078
+  response: 7E80562091A0A1A
+- expected_values:
+    TAURUS_ETC_ANG_DES: 5.85938
+  response: 7E80562091A0BB8
+- expected_values:
+    TAURUS_ETC_ANG_DES: 6.72852
+  response: 7E80562091A0D75
+- expected_values:
+    TAURUS_ETC_ANG_DES: 6.89844
+  response: 7E80562091A0DCC
+- expected_values:
+    TAURUS_ETC_ANG_DES: 13.7168
+  response: 7E80562091A1B6F

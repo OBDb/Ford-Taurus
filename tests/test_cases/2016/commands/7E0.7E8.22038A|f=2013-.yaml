@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22038A|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: 0
+  response: 7E80462038A00
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: 0.03125
+  response: 7E80462038A02
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: -0.34375
+  response: 7E80462038AEA
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: -0.15625
+  response: 7E80462038AF6
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: -0.0625
+  response: 7E80462038AFC
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: -0.04688
+  response: 7E80462038AFD
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL3_NORM: -0.01562
+  response: 7E80462038AFF

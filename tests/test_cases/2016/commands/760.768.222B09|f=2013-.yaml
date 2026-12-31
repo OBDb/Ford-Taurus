@@ -1,0 +1,17 @@
+command_id: 760.768.222B09|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_RL_VSS: 0
+  response: 76804622B0900
+- expected_values:
+    TAURUS_RL_VSS: 21
+  response: 76804622B0915
+- expected_values:
+    TAURUS_RL_VSS: 23
+  response: 76804622B0917
+- expected_values:
+    TAURUS_RL_VSS: 35
+  response: 76804622B0923
+- expected_values:
+    TAURUS_RL_VSS: 44
+  response: 76804622B092C

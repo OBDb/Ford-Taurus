@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.220319|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 0
+  response: '7E8056203190000'
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 0.0625
+  response: '7E8056203190001'
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 0.1875
+  response: '7E8056203190003'
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 0.25
+  response: '7E8056203190004'
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 15.5625
+  response: 7E80562031900F9
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 43.4375
+  response: 7E80562031902B7
+- expected_values:
+    TAURUS_VCT_EXH_ACT: 50
+  response: 7E805620319FFFF

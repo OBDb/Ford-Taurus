@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F40D|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_VSS: 0
+  response: 7E80462F40D00
+- expected_values:
+    TAURUS_VSS: 5
+  response: 7E80462F40D05
+- expected_values:
+    TAURUS_VSS: 17
+  response: 7E80462F40D11
+- expected_values:
+    TAURUS_VSS: 22
+  response: 7E80462F40D16
+- expected_values:
+    TAURUS_VSS: 55
+  response: 7E80462F40D37

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2203BA|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_AAT_V: 3.12317
+  response: 7E8056203BA027F
+- expected_values:
+    TAURUS_AAT_V: 3.12805
+  response: 7E8056203BA0280
+- expected_values:
+    TAURUS_AAT_V: 3.13294
+  response: 7E8056203BA0281
+- expected_values:
+    TAURUS_AAT_V: 3.14272
+  response: 7E8056203BA0283
+- expected_values:
+    TAURUS_AAT_V: 3.14761
+  response: 7E8056203BA0284
+- expected_values:
+    TAURUS_AAT_V: 3.15249
+  response: 7E8056203BA0285

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22116B
+test_cases:
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 3.75
+  response: 7E80562116B000F
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 9.75
+  response: 7E80562116B0027
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 11.25
+  response: 7E80562116B002D
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 13
+  response: 7E80562116B0034
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 14
+  response: 7E80562116B0038
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 14.5
+  response: 7E80562116B003A
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 15
+  response: 7E80562116B003C
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 15.5
+  response: 7E80562116B003E
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 22.75
+  response: 7E80562116B005B
+- expected_values:
+    TAURUS_IGN_TIM_CYL1: 26.25
+  response: 7E80562116B0069

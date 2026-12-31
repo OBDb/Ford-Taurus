@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F40C|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_RPM: 843.5
+  response: 7E80562F40C0D2E
+- expected_values:
+    TAURUS_RPM: 873.25
+  response: 7E80562F40C0DA5
+- expected_values:
+    TAURUS_RPM: 874
+  response: 7E80562F40C0DA8
+- expected_values:
+    TAURUS_RPM: 874.25
+  response: 7E80562F40C0DA9
+- expected_values:
+    TAURUS_RPM: 875.75
+  response: 7E80562F40C0DAF
+- expected_values:
+    TAURUS_RPM: 877.25
+  response: 7E80562F40C0DB5
+- expected_values:
+    TAURUS_RPM: 913
+  response: 7E80562F40C0E44
+- expected_values:
+    TAURUS_RPM: 1092
+  response: 7E80562F40C1110
+- expected_values:
+    TAURUS_RPM: 1333.5
+  response: 7E80562F40C14D6
+- expected_values:
+    TAURUS_RPM: 1473.75
+  response: 7E80562F40C1707

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221E14
+test_cases:
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 8.5
+  response: 7E805621E140022
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 9.5
+  response: 7E805621E140026
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 73.25
+  response: 7E805621E140125
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 453.75
+  response: 7E805621E140717
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 570.5
+  response: 7E805621E1408EA
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 824.5
+  response: 7E805621E140CE2
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 869
+  response: 7E805621E140D94
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 870
+  response: 7E805621E140D98
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 874
+  response: 7E805621E140DA8
+- expected_values:
+    TAURUS_ACT_TQ_CONV_SLIP: 876
+  response: 7E805621E140DB0

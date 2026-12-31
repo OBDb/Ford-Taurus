@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.220404|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_KS2_RAW: 72
+  response: '7E8056204040048'
+- expected_values:
+    TAURUS_KS2_RAW: 75
+  response: 7E805620404004B
+- expected_values:
+    TAURUS_KS2_RAW: 78
+  response: 7E805620404004E
+- expected_values:
+    TAURUS_KS2_RAW: 86
+  response: '7E8056204040056'
+- expected_values:
+    TAURUS_KS2_RAW: 103
+  response: '7E8056204040067'
+- expected_values:
+    TAURUS_KS2_RAW: 108
+  response: 7E805620404006C
+- expected_values:
+    TAURUS_KS2_RAW: 124
+  response: 7E805620404007C

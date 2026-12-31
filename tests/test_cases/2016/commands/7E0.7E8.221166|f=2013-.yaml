@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221166|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 0
+  response: '7E8056211660000'
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 9.6344
+  response: 7E8056211660C55
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 11.70044
+  response: 7E8056211660EFA
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 16.51001
+  response: '7E8056211661522'
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 24.02649
+  response: 7E8056211661EC1
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 35.11963
+  response: 7E8056211662CF4
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 39.87427
+  response: 7E805621166330A
+- expected_values:
+    TAURUS_EVAP_PURGE_CMD: 78.33862
+  response: '7E8056211666446'

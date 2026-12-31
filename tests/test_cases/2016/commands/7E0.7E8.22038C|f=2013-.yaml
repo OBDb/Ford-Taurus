@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22038C|f=2013-
+test_cases:
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: 0.07812
+  response: 7E80462038C05
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: 0.09375
+  response: 7E80462038C06
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.35938
+  response: 7E80462038CE9
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.1875
+  response: 7E80462038CF4
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.10938
+  response: 7E80462038CF9
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.09375
+  response: 7E80462038CFA
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.07812
+  response: 7E80462038CFB
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.04688
+  response: 7E80462038CFD
+- expected_values:
+    TAURUS_PCM_MISF_ACCEL_CYL5_NORM: -0.03125
+  response: 7E80462038CFE

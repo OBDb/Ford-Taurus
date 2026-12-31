@@ -1,0 +1,14 @@
+command_id: 760.768.22F40D
+test_cases:
+- expected_values:
+    TAURUS_VSS_760: 0
+  response: 7680462F40D00
+- expected_values:
+    TAURUS_VSS_760: 23
+  response: 7680462F40D17
+- expected_values:
+    TAURUS_VSS_760: 36
+  response: 7680462F40D24
+- expected_values:
+    TAURUS_VSS_760: 42
+  response: 7680462F40D2A
