@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TAURUS_PF_DIFF_P_FEEDBACK_V: 1.5632
   response: 7E8056203E30640
+- expected_values:
+    TAURUS_PF_DIFF_P_FEEDBACK_V: 1.59251
+  response: 7E8056203E3065E

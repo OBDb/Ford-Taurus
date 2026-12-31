@@ -16,5 +16,14 @@ test_cases:
     TAURUS_BAT_V_7E0: 13.726
   response: 7E80562F442359E
 - expected_values:
+    TAURUS_BAT_V_7E0: 13.753
+  response: 7E80562F44235B9
+- expected_values:
+    TAURUS_BAT_V_7E0: 13.781
+  response: 7E80562F44235D5
+- expected_values:
+    TAURUS_BAT_V_7E0: 13.808
+  response: 7E80562F44235F0
+- expected_values:
     TAURUS_BAT_V_7E0: 13.89
   response: 7E80562F4423642
